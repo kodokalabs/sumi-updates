@@ -1,0 +1,8 @@
+{
+ "product": "sumi",
+ "version": "0.1.0",
+ "released": "2026-12-11",
+ "summary": "First release: setup and brand packs, brief, write (AKIRA), review (KANSA), site audit, publish as draft, approval log and monthly report, migaki gate with lite mode.",
+ "download": "Your Polar customer portal (Downloads) has the new sumi.skill file.",
+ "changelog": "https://github.com/kodokalabs/sumi-updates/blob/main/CHANGELOG.md"
+}
