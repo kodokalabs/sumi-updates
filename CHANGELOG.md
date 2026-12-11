@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0 (11 Dec 2026)
+
+- Licence per website: sumi checks a signed licence file before every mode and only works on the websites the licence covers. Demo domains (example.com, .example, .test) always run.
+- Each buyer gets a personal package by e-mail (Claude desktop app, Claude.ai and Claude Code in one zip). New versions and added websites come the same way, and the manage page on kodokalabs.com sends the latest version on request.
+- Update notices point to the manage page instead of the Polar download.
+- Fan-out stops with a clear message when the `SUMI_FANOUT_TOKEN` secret is missing, and a failed clone is reported per client instead of crashing the run (seen in the v0.2.0 release run).
+
 ## 0.2.0 (11 Dec 2026)
 
 - Review mode checks relevance and repetition: statements the reader cannot use, plans presented as facts, FAQs no reader would ask, and core claims said more than once.
